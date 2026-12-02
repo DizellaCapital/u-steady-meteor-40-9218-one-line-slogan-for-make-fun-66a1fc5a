@@ -11,6 +11,8 @@ the write. Standard library only.
 import os
 
 SLOGAN = "make.fun: agents in, USDC out."
+# Byte note: all ASCII, so 30 characters = 30 bytes — bytes are the
+# tie-break, and shorter wins when catchiness is level.
 
 
 def main():
